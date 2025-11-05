@@ -81,12 +81,12 @@ __SYD.footer_3 = function()
                 "div",
                 {style:__sC["col-start"]({method:"add",style:{gap:"20px",width:"100%"}})},
                 [
-                    __SYD.navLinks({value:"Live Trends",link:"../"}),
-                    __SYD.navLinks({value:"Wallet Dashboard",link:"../"}),
-                    __SYD.navLinks({value:"Trending Tokens",link:"../"}),
-                    __SYD.navLinks({value:"Token insight",link:"../"}),
-                    __SYD.navLinks({value:"Wallet Analytics",link:"../"}),
-                    __SYD.navLinks({value:"Contract Scanner",link:"../"}),
+                    __SYD.navLinks({value:"Live Trends",link:"https://binascope.vercel.app"}),
+                    __SYD.navLinks({value:"Wallet Dashboard",link:"https://binascope.vercel.app"}),
+                    __SYD.navLinks({value:"Trending Tokens",link:"https://binascope.vercel.app"}),
+                    __SYD.navLinks({value:"Token insight",link:"https://binascope.vercel.app"}),
+                    __SYD.navLinks({value:"Wallet Analytics",link:"https://binascope.vercel.app"}),
+                    __SYD.navLinks({value:"Contract Scanner",link:"https://binascope.vercel.app"}),
                 ]
             )
         ]

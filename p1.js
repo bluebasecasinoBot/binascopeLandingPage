@@ -39,8 +39,8 @@ __SYD["page1"] = () => {
                             { style: __sC["nav_actions"]() },
                             [
                                 $(
-                                    "div",
-                                    { style: __sC["nav_actions"]() },
+                                    "a",
+                                    { style: __sC["nav_actions"](),href:"https://binascope.vercel.app" },
                                     [
                                         $(
                                             "button",

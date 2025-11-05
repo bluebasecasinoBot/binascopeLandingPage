@@ -82,13 +82,13 @@ __SYD.p2_card = function({cname="" , supply=0 , volume=0 , price="" , change="" 
                         ]
                     ),
                     $(
-                        "div",
-                        { style: __sC["nav_actions"]() },
+                        "a",
+                        { style: __sC["nav_actions"]() , href:"https://binascope.vercel.app"},
                         [
                             $(
                                 "button",
                                 { style:`padding:15px 20px;background:transparent;border:2px solid ${SYD_VAR.mainTheme.get()};border-radius:30px;overflow:hidden;display:flex;align-items:center;padding-left:15px;font-weight:900;cursor:pointer;min-width:max-content;color:${SYD_VAR.mainTheme.get()}`},
-                                ["Buy & Trade"]
+                                ["Analyse Token"]
                             ),
                         ]
                     ),
